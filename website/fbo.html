@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Airports & FBOs | RampReady Aviation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+
+    <div class="brand">
+      <img src="images/logo-secondary.png" alt="RampReady Aviation Logo" class="site-logo">
+    </div>
+
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="owners.html">Aircraft Owners</a>
+      <a href="providers.html">Providers</a>
+      <a href="fbo.html">Airports & FBOs</a>
+      <a href="verification.html">Verification</a>
+      <a class="nav-button" href="contact.html">Join the Network</a>
+    </nav>
+
+    <button class="menu-toggle" aria-label="Open menu">☰</button>
+
+  </div>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="owners.html">Aircraft Owners</a>
+    <a href="providers.html">Providers</a>
+    <a href="fbo.html">Airports & FBOs</a>
+    <a href="verification.html">Verification</a>
+    <a href="contact.html">Join the Network</a>
+  </div>
+</header>
+
+
+<div class="container" style="max-width:700px; margin-top:60px;">
+
+  <h1>Support for Airports & FBOs</h1>
+
+  <p class="subtext">
+    RampReady helps airports and FBOs quickly connect aircraft owners with trusted maintenance providers,
+    ensuring fast turnaround and safe operations.
+  </p>
+
+  <h2>How We Help</h2>
+  <ul>
+    <li>Match owners with qualified A&P, IA, avionics, and NDT providers</li>
+    <li>Support AOG situations with rapid response</li>
+    <li>Assist with overflow maintenance needs</li>
+    <li>Provide a trusted network of vetted professionals</li>
+  </ul>
+
+  <p class="subtext">
+    Use the form below to request support, report an AOG, or coordinate maintenance assistance.
+  </p>
+
+  <!-- ⭐ FBO SUPPORT FORM -->
+  <form action="https://formspree.io/f/mbdbwbdw" method="POST">
+    <input type="hidden" name="subject" value="FBO Request – Airport Submission">
+    <input type="hidden" name="Form Type" value="FBO Support Request">
+
+    <label>Airport / FBO Name</label>
+    <input type="text" name="FBO Name" required>
+
+    <label>Contact Name</label>
+    <input type="text" name="Contact Name" required>
+
+    <label>Email</label>
+    <input type="email" name="Email" required>
+
+    <label>Phone Number</label>
+    <input type="text" name="Phone">
+
+    <label>Airport Identifier (ICAO / FAA)</label>
+    <input type="text" name="Airport Identifier" required>
+
+    <label>Request Type</label>
+    <select name="Request Type" required>
+      <option value="">Select request type</option>
+      <option>AOG Support</option>
+      <option>Maintenance Provider Needed</option>
+      <option>Overflow Maintenance Assistance</option>
+      <option>Avionics Support</option>
+      <option>NDT Support</option>
+      <option>General Inquiry</option>
+    </select>
+
+    <label>Details</label>
+    <textarea name="Details" rows="4" required></textarea>
+
+<label>Attach Photos / Facility Documents (optional)</label>
+<input
+  type="url"
+  name="Supporting Documents"
+  placeholder="Paste a shared Google Drive, OneDrive, Dropbox, or photo link">
+
+<p class="subtext">
+Include photos, airport/FBO notes, aircraft location details, ramp information, or supporting documents.
+</p>
+
+<label class="legal-check">
+  <input type="checkbox" name="fbo_terms_acknowledged" required>
+  I understand RampReady Aviation provides introductions between independent parties and is not responsible for
+  maintenance performed by independent providers. I agree to the
+  <a href="terms.html" target="_blank">Terms & Conditions</a>.
+</label>
+
+<input type="hidden" name="terms_version" value="RampReady-TC-v1.0">
+<input type="hidden" name="acknowledgment_date" id="acknowledgment_date">
+
+    <button type="submit" class="button primary">Submit Request</button>
+  </form>
+
+</div>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+
+    <div class="footer-brand">
+      <img src="images/logo-secondary.png" alt="RampReady Aviation Logo" class="footer-logo">
+      <h3>RampReady Aviation</h3>
+      <p>Connections made easy.</p>
+      <p>Nationwide aviation maintenance connection platform.</p>
+      <a href="mailto:connections@rampreadyaviation.com">connections@rampreadyaviation.com</a>
+    </div>
+
+    <div>
+      <h4>Platform</h4>
+      <a href="owners.html">Aircraft Owners</a>
+      <a href="providers.html">Providers</a>
+      <a href="fbo.html">Airports & FBOs</a>
+      <a href="verification.html">Verification</a>
+      <a href="support.html">Provider Support</a>
+    </div>
+
+  <div>
+  <h4>Company</h4>
+  <a href="contact.html">Contact</a>
+  <a href="providers.html">Founding Provider Program</a>
+  <a href="terms.html">Terms & Conditions</a>
+  <a href="privacy.html">Privacy Policy</a>
+  <a href="verification-policy.html">Verification Policy</a>
+  <a href="provider-agreement.html">Provider Agreement</a>
+</div>
+
+    <div>
+      <h4>Connect</h4>
+      <a href="mailto:connections@rampreadyaviation.com">Email RampReady</a>
+      <a href="#">LinkedIn</a>
+      <a href="#">Facebook</a>
+      <a href="#">Instagram</a>
+    </div>
+
+  <div class="footer-disclaimer">
+  RampReady Aviation LLC is a connection platform that facilitates introductions
+  between aircraft owners, operators, FBOs, and independent maintenance providers.
+  RampReady Aviation does not perform, supervise, inspect, approve, certify, or
+  guarantee maintenance services.
+</div>
+
+<div class="footer-disclaimer">
+  RampReady Aviation LLC is a connection platform only. RampReady does not perform,
+  supervise, inspect, approve, certify, warrant, or guarantee maintenance services.
+  All maintenance services are performed by independent providers.
+</div>
+
+<div class="footer-bottom">
+  © 2026 RampReady Aviation LLC. All rights reserved.
+</div>
+</footer>
+
+<script>
+  const menuBtn = document.querySelector(".menu-toggle");
+  const mobileMenu = document.getElementById("mobileMenu");
+
+  if (menuBtn && mobileMenu) {
+    menuBtn.addEventListener("click", () => {
+      mobileMenu.classList.toggle("active");
+    });
+  }
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const dateField = document.getElementById("acknowledgment_date");
+    if (dateField) {
+      dateField.value = new Date().toISOString();
+    }
+  });
+</script>
+
+</body>
+</html>

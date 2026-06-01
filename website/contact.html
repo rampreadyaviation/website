@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Join the Network | RampReady Aviation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+
+    <div class="brand">
+      <img src="images/logo-secondary.png" alt="RampReady Aviation Logo" class="site-logo">
+    </div>
+
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="owners.html">Aircraft Owners</a>
+      <a href="providers.html">Providers</a>
+      <a href="fbo.html">Airports & FBOs</a>
+      <a href="verification.html">Verification</a>
+      <a class="nav-button" href="contact.html">Join the Network</a>
+    </nav>
+
+    <button class="menu-toggle" aria-label="Open menu">☰</button>
+
+  </div>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="owners.html">Aircraft Owners</a>
+    <a href="providers.html">Providers</a>
+    <a href="fbo.html">Airports & FBOs</a>
+    <a href="verification.html">Verification</a>
+    <a href="contact.html">Join the Network</a>
+  </div>
+</header>
+
+
+<div class="container" style="max-width:600px; margin-top:60px;">
+
+  <h1>Join the RampReady Network</h1>
+  <p>Whether you're an aircraft owner, provider, airport, or FBO, we’d love to connect.</p>
+
+  <!-- UPDATED FORM -->
+  <form action="https://formspree.io/f/xykvoore" method="POST">
+    <input type="hidden" name="subject" value="Contact – RampReady Network Inquiry">
+    <input type="hidden" name="Form Type" value="Network Contact">
+
+    <label>Name</label>
+    <input type="text" name="Name" required>
+
+    <label>Email</label>
+    <input type="email" name="Email" required>
+
+    <label>Role</label>
+    <select name="Role" required>
+      <option value="">Select your role</option>
+      <option>Aircraft Owner</option>
+      <option>A&P / IA</option>
+      <option>Avionics Provider</option>
+      <option>NDT Specialist</option>
+      <option>Mobile Mechanic</option>
+      <option>Airport / FBO</option>
+      <option>Other</option>
+    </select>
+
+    <label>Message</label>
+    <textarea name="Message" rows="4"></textarea>
+
+<input type="hidden" name="terms_version" value="RampReady-TC-v1.0">
+<input type="hidden" name="acknowledgment_date" id="acknowledgment_date">
+
+    <button type="submit" class="button primary">Submit</button>
+
+  </form>
+
+</div>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+
+    <div class="footer-brand">
+      <img src="images/logo-secondary.png" alt="RampReady Aviation Logo" class="footer-logo">
+      <h3>RampReady Aviation</h3>
+      <p>Connections made easy.</p>
+      <p>Nationwide aviation maintenance connection platform.</p>
+      <a href="mailto:connections@rampreadyaviation.com">connections@rampreadyaviation.com</a>
+    </div>
+
+    <div>
+      <h4>Platform</h4>
+      <a href="owners.html">Aircraft Owners</a>
+      <a href="providers.html">Providers</a>
+      <a href="fbo.html">Airports & FBOs</a>
+      <a href="verification.html">Verification</a>
+      <a href="support.html">Provider Support</a>
+    </div>
+
+    <div>
+      <h4>Company</h4>
+      <a href="contact.html">Contact</a>
+      <a href="providers.html">Founding Provider Program</a>
+      <a href="terms.html">Terms & Conditions</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="verification-policy.html">Verification Policy</a>
+      <a href="provider-agreement.html">Provider Agreement</a>
+    </div>
+
+    <div>
+      <h4>Connect</h4>
+      <a href="mailto:connections@rampreadyaviation.com">Email RampReady</a>
+      <a href="#">LinkedIn</a>
+      <a href="#">Facebook</a>
+      <a href="#">Instagram</a>
+    </div>
+
+  </div>
+
+  <div class="footer-disclaimer">
+    RampReady Aviation LLC is a connection platform only. RampReady does not perform,
+    supervise, inspect, approve, certify, warrant, or guarantee maintenance services.
+    All maintenance services are performed by independent providers.
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 RampReady Aviation LLC. All rights reserved.
+  </div>
+</footer>
